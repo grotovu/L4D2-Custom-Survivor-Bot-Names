@@ -1,7 +1,11 @@
 # L4D2 Custom Survivor Bot Names
-A simple plugin that gives survivor custom names when presented in a stats plugin that uses its cvars. Doesn't do anything on its own.
+A simple optional plugin that gives survivor custom names when presented in a stats plugin that uses its cvars. Doesn't do anything on its own.
 It's mostly for my other plugins that prints stats with the bot survivor names being anything other than the original names.
 Made with AI.
+
+**Used in my other plugins:**
+- Early Stats Crawl: https://github.com/grotovu/l4d2-early-stats-crawl-in-console-with-print-to-file
+- Stats History: https://github.com/grotovu/L4D2-Lifetime-Stats-History
 
 **Cvars in cfg/sourcemod/l4d2_custom_bot_names.cfg**
 ```
